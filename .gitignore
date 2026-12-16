@@ -1,0 +1,18 @@
+# Виртуальные окружения и кеш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Кеш тестов и линтеров
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Файлы IDE
+.idea/
+*.iml
